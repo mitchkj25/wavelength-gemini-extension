@@ -2,26 +2,30 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "wavelength",
   "displayName": "Wavelength",
-  "version": "1.0.0",
-  "description": "Turn calls, meeting notes, and code into editable process flow diagrams in Wavelength, then share or export them.",
-  "logo": "logo.png",
+  "version": "1.1.0",
+  "description": "Turn calls, notes, and code into editable process flow diagrams. Find the gaps, then send the flow to Jira, Notion, Slack, and more.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Turn these call notes into a process flow and list the questions to ask next",
+    "Map the request flow in this repo as a Wavelength diagram",
+    "Find the gaps in my newest Wavelength flow"
+  ],
   "author": {
     "name": "Wavelength",
     "url": "https://wavelengthflow.com"
   },
-  "homepage": "https://wavelengthflow.com",
+  "homepage": "https://wavelengthflow.com/mcp.html",
   "repository": "https://github.com/mitchkj25/wavelength-gemini-extension",
   "license": "MIT",
   "keywords": [
     "process flow",
+    "process map",
     "flowchart",
     "diagram",
     "meeting notes",
+    "transcript",
+    "data lineage",
+    "mermaid",
     "mcp"
-  ],
-  "suggestedPrompts": [
-    "Turn these meeting notes into a process flow",
-    "Map the request flow in this repo as a Wavelength diagram",
-    "List my recent Wavelength flows"
   ]
 }

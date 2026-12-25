@@ -1,11 +1,14 @@
 # Wavelength
 
-Wavelength turns calls, notes, and code into editable process flow diagrams. Use the Wavelength MCP tools when the user asks for a flowchart, a process map, or a diagram of how something works.
+Wavelength turns calls, notes, and code into editable process flow diagrams. Use the Wavelength MCP tools when the user names Wavelength. Use them when the user asks for a flowchart, a process map, or a data lineage diagram. Use them for a diagram of how code works too.
 
-- For notes, transcripts, and plain-language descriptions, call create_flow_from_text or notes_to_flow.
+- For a description, call notes, or a transcript, call create_flow_from_text. For a list of short notes, call notes_to_flow.
 - For code, read the code, build the graph yourself, and call create_flow_from_graph. Use one node for each step and one decision node for each branch.
-- To change a saved flow, find it with search_flows or list_flows. Then use edit_flow, or use add_nodes, update_nodes, remove_nodes, add_edges, update_edges, and remove_edges for exact changes.
+- For an existing Mermaid, draw.io, SVG, n8n, Zapier, or dbt file, call import_diagram.
+- To change a saved flow, find it with search_flows or list_flows. Then call edit_flow, or call add_nodes, update_nodes, remove_nodes, add_edges, update_edges, and remove_edges for exact changes.
+- To find gaps, call review_flow. For follow-up questions, call suggest_followups.
 - To put a flow in a file or a README, call export_flow with mermaid, svg, drawio, or json.
-- To send a flow to Jira, Confluence, Notion, Salesforce, ServiceNow, HubSpot, Google Drive, or a chat channel, call list_connections first, then the matching send tool.
+- To send a flow to another tool, call list_connections first, then the send tool that it names.
 - Always give the user the flow link that the tool returns.
-- Do not send secrets, keys, or customer data to Wavelength. Send only the flow.
+- Ask the user before you delete a flow, make a public link, or send a flow to another tool.
+- When you map code, send only the flow, not the source code. Never send secrets or keys.
